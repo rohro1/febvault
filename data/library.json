@@ -192,6 +192,22 @@
      "duration": 1301
     }
    ]
+  },
+  {
+   "id": "43bccd99f3f7",
+   "title": "Bachelor Point | Season 05 | Chapters 16 | Episode 127 | King Shahapur Tv Natok",
+   "date": "2026-11-01",
+   "source": "https://www.febspot.com/video/3602190",
+   "duration": 1282,
+   "height": 1080,
+   "size": 271888965,
+   "parts": [
+    {
+     "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-01_43bccd99f3f7_bachelor-point-season-05-chapters-16-episode-127-k.mp4",
+     "size": 271888965,
+     "duration": 1282
+    }
+   ]
   }
  ],
  "skipped": {
@@ -200,5 +216,5 @@
  },
  "failed": {},
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-13T22:18:58+00:00"
+ "updated": "2026-12-13T23:02:35+00:00"
 }
