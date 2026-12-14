@@ -768,6 +768,22 @@
      "duration": 1349
     }
    ]
+  },
+  {
+   "id": "a5cd46733c44",
+   "title": "Bachelor Point | Season 05 | Chapters 12 | Episode 91 | King Shahapur Tv",
+   "date": "2026-06-03",
+   "source": "https://www.febspot.com/video/3254712",
+   "duration": 1195,
+   "height": 1080,
+   "size": 281360083,
+   "parts": [
+    {
+     "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-06-03_a5cd46733c44_bachelor-point-season-05-chapters-12-episode-91-ki.mp4",
+     "size": 281360083,
+     "duration": 1195
+    }
+   ]
   }
  ],
  "skipped": {
@@ -776,6 +792,6 @@
  },
  "failed": {},
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-14T09:14:05+00:00",
+ "updated": "2026-12-14T09:23:24+00:00",
  "checked": "2026-12-14T07:23:10+00:00"
 }
