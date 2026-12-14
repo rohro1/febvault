@@ -784,6 +784,22 @@
      "duration": 1195
     }
    ]
+  },
+  {
+   "id": "7ae27a288eb9",
+   "title": "Bachelor Point | Season 05 | Chapters 12 | Episode 90 | King Shahapur Tv Natok",
+   "date": "2026-06-03",
+   "source": "https://www.febspot.com/video/3254700",
+   "duration": 1240,
+   "height": 1080,
+   "size": 287236446,
+   "parts": [
+    {
+     "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-06-03_7ae27a288eb9_bachelor-point-season-05-chapters-12-episode-90-ki.mp4",
+     "size": 287236446,
+     "duration": 1240
+    }
+   ]
   }
  ],
  "skipped": {
@@ -792,6 +808,6 @@
  },
  "failed": {},
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-14T09:23:24+00:00",
+ "updated": "2026-12-14T09:41:23+00:00",
  "checked": "2026-12-14T07:23:10+00:00"
 }
