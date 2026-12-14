@@ -384,6 +384,22 @@
      "duration": 1326
     }
    ]
+  },
+  {
+   "id": "1acf7b3a25f0",
+   "title": "Bachelor Point | Season 05 | Chapters 15 | Episode 115 | King Shahapur Tv Natok",
+   "date": "2026-09-17",
+   "source": "https://www.febspot.com/video/3463677",
+   "duration": 1334,
+   "height": 1080,
+   "size": 284106469,
+   "parts": [
+    {
+     "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_1acf7b3a25f0_bachelor-point-season-05-chapters-15-episode-115-k.mp4",
+     "size": 284106469,
+     "duration": 1334
+    }
+   ]
   }
  ],
  "skipped": {
@@ -392,6 +408,6 @@
  },
  "failed": {},
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-14T02:21:19+00:00",
+ "updated": "2026-12-14T02:22:22+00:00",
  "checked": "2026-12-14T02:17:21+00:00"
 }
