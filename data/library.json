@@ -432,6 +432,22 @@
      "duration": 1062
     }
    ]
+  },
+  {
+   "id": "47e09efa0cb6",
+   "title": "Bachelor Point | Season 05 | Chapters 14 | Episode 112 | King Shahapur Tv Natok",
+   "date": "2026-08-20",
+   "source": "https://www.febspot.com/video/3358964",
+   "duration": 1275,
+   "height": 1080,
+   "size": 266211752,
+   "parts": [
+    {
+     "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-08-20_47e09efa0cb6_bachelor-point-season-05-chapters-14-episode-112-k.mp4",
+     "size": 266211752,
+     "duration": 1275
+    }
+   ]
   }
  ],
  "skipped": {
@@ -440,6 +456,6 @@
  },
  "failed": {},
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-14T02:23:38+00:00",
+ "updated": "2026-12-14T03:04:20+00:00",
  "checked": "2026-12-14T02:17:21+00:00"
 }
