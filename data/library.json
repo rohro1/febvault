@@ -752,6 +752,22 @@
      "duration": 1252
     }
    ]
+  },
+  {
+   "id": "14ce48605267",
+   "title": "Bachelor Point | Season 05 | Chapter 13 | Episode 101 |  King Shahapur Tv Natok",
+   "date": "2026-07-17",
+   "source": "https://www.febspot.com/video/3307817",
+   "duration": 1349,
+   "height": 1080,
+   "size": 288361388,
+   "parts": [
+    {
+     "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-07-17_14ce48605267_bachelor-point-season-05-chapter-13-episode-101-ki.mp4",
+     "size": 288361388,
+     "duration": 1349
+    }
+   ]
   }
  ],
  "skipped": {
@@ -760,6 +776,6 @@
  },
  "failed": {},
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-14T09:02:48+00:00",
+ "updated": "2026-12-14T09:14:05+00:00",
  "checked": "2026-12-14T07:23:10+00:00"
 }
