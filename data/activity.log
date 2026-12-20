@@ -1,9 +1,3 @@
-12-20 22:43:55   YouTube info failed https://www.youtube.com/watch?v=QweWBS_CJCc: ERROR: [youtube] QweWBS_CJCc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
-12-20 22:43:55   YouTube info failed https://www.youtube.com/watch?v=Rq5mDrNXxes: ERROR: [youtube] Rq5mDrNXxes: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-20 22:43:55   YouTube info failed https://www.youtube.com/watch?v=KC04GUn4mg4: ERROR: [youtube] KC04GUn4mg4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
-12-20 22:43:55   YouTube info failed https://www.youtube.com/watch?v=AbeRjuizcxk: ERROR: [youtube] AbeRjuizcxk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-20 22:43:55   YouTube info failed https://www.youtube.com/watch?v=2oo9AA3S4O8: ERROR: [youtube] 2oo9AA3S4O8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
-12-20 22:43:55   YouTube info failed https://www.youtube.com/watch?v=xPXpPCKplkY: ERROR: [youtube] xPXpPCKplkY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
 12-20 22:43:56   YouTube info failed https://www.youtube.com/watch?v=kjvQ63sJKqA: ERROR: [youtube] kjvQ63sJKqA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
 12-20 22:43:56   YouTube info failed https://www.youtube.com/watch?v=Bo_J9JY5jPA: ERROR: [youtube] Bo_J9JY5jPA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
 12-20 22:43:56   YouTube info failed https://www.youtube.com/watch?v=QFs-acOOG8s: ERROR: [youtube] QFs-acOOG8s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
@@ -398,3 +392,9 @@
 12-20 23:07:29   rendering 480p
 12-20 23:08:57   uploading 2026-10-31_42e87ad25113_bachelor-point-season-05-chapters-16-episode-121-k_720p.mp4 (171 MB) -> archive-2026
 12-20 23:09:05   uploading 2026-10-31_42e87ad25113_bachelor-point-season-05-chapters-16-episode-121-k_480p.mp4 (103 MB) -> archive-2026
+12-20 23:09:12 Renditions for Bachelor Point | Season 05 | Chapters 15 | Episode 119 | Kin
+12-20 23:09:12   fetching original to build [720, 480]
+12-20 23:09:20   rendering 720p
+12-20 23:11:06   rendering 480p
+12-20 23:12:22   uploading 2026-09-17_e17a1209a417_bachelor-point-season-05-chapters-15-episode-119-k_720p.mp4 (144 MB) -> archive-2026
+12-20 23:12:29   uploading 2026-09-17_e17a1209a417_bachelor-point-season-05-chapters-15-episode-119-k_480p.mp4 (86 MB) -> archive-2026
