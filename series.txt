@@ -1,15 +1,11 @@
-# FebVault settings. Lines starting with # are ignored.
+# FebVault settings (edited from the website admin panel)
 
 [channels]
-# Paste your two YouTube channel (or playlist) links here, one per line, for example:
-# https://www.youtube.com/@channelninebd.official
-# https://www.youtube.com/@dhrubatv
-# https://www.youtube.com/@BoomFilmsOfficial
+https://www.youtube.com/@channelninebd.official
+https://www.youtube.com/@dhrubatv
+https://www.youtube.com/@BoomFilmsOfficial
 
 [series]
-# Name | keywords (comma separated, matched against the video title)
-# A video lands in the FIRST series with a matching keyword. Numbers match whole numbers
-# only, so "season 1" does NOT match "season 12". Edit these to match your real titles.
 Bachelor Point - Season 1 | season 01, season 1
 Bachelor Point - Season 2 | season 02, season 2
 Bachelor Point - Season 3 | season 03, season 3
@@ -17,6 +13,4 @@ Bachelor Point - Season 4 | season 04, season 4
 Bachelor Point - Season 5 | season 05, season 5
 
 [hide]
-# Words/phrases removed from the titles you SEE on screen (nothing is deleted).
-# Start with = to hide only a title segment that is exactly that word.
 king shahapur, like common, natok, =share
