@@ -1,7 +1,7 @@
 name: Sync videos
 on:
   schedule:
-    - cron: "23 9 * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
     inputs:
       doctor:
@@ -15,8 +15,6 @@ on:
 permissions:
   contents: write
   actions: write
-  pages: write
-  id-token: write
 concurrency:
   group: febvault-sync
   cancel-in-progress: false
@@ -31,18 +29,24 @@ jobs:
       SINCE_DATE: ${{ vars.SINCE_DATE }}
       VIDEO_URL_REGEX: ${{ vars.VIDEO_URL_REGEX }}
       TIME_BUDGET_MIN: ${{ vars.TIME_BUDGET_MIN }}
+      MAX_HEIGHT: ${{ vars.MAX_HEIGHT }}
+      RENDITIONS: ${{ vars.RENDITIONS }}
+      YT_COOKIES: ${{ secrets.YT_COOKIES }}
       RETRY_FAILED: ${{ inputs.retry_failed && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
       - name: Tools
         run: |
           if ! ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libx264; then
             sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           fi
-          pip install -q -U yt-dlp requests beautifulsoup4
+          pip install -q -U "yt-dlp[default]" requests beautifulsoup4
       - name: Keep the schedule enabled
         continue-on-error: true
         run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/sync.yml/enable"
@@ -56,24 +60,3 @@ jobs:
       - name: Continue backfill in a new run
         if: ${{ steps.sync.outcome == 'success' && steps.sync.outputs.remaining != '' && steps.sync.outputs.remaining != '0' && steps.sync.outputs.processed != '0' }}
         run: gh workflow run sync.yml
-  deploy:
-    needs: sync
-    if: ${{ always() && needs.sync.result != 'skipped' }}
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.dep.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - run: |
-          mkdir _site
-          cp site/* _site/
-          cp data/library.json _site/library.json
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: dep
-        uses: actions/deploy-pages@v4
