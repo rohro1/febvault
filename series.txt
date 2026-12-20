@@ -2,8 +2,9 @@
 
 [channels]
 # Paste your two YouTube channel (or playlist) links here, one per line, for example:
-# https://www.youtube.com/@MyFirstChannel
-# https://www.youtube.com/@MySecondChannel
+# https://www.youtube.com/@channelninebd.official
+# https://www.youtube.com/@dhrubatv
+# https://www.youtube.com/@BoomFilmsOfficial
 
 [series]
 # Name | keywords (comma separated, matched against the video title)

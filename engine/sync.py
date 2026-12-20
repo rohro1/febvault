@@ -39,8 +39,13 @@ NEXT_WORDS = {"next", "next »", "next ›", "»", "›", ">", "more", "load mor
 _last_deploy = [None]
 
 
+ACTIVITY = []
+
+
 def log(m):
     print(m, flush=True)
+    ACTIVITY.append(f"{dt.datetime.now(dt.timezone.utc):%m-%d %H:%M:%S} {str(m)[:300]}")
+    del ACTIVITY[:-400]
 
 
 def sh(cmd, **kw):
@@ -338,6 +343,10 @@ def save(m):
 
 
 def commit(msg):
+    try:
+        (ROOT / "data" / "activity.log").write_text("\n".join(ACTIVITY) + "\n", encoding="utf-8")
+    except Exception:
+        pass
     subprocess.run(["git", "-C", str(ROOT), "add", "data"], check=True)
     if subprocess.run(["git", "-C", str(ROOT), "diff", "--cached", "--quiet"]).returncode == 0:
         return
