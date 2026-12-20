@@ -466,22 +466,22 @@
    "variants": [
     {
      "height": 720,
-     "size": 147954644,
+     "size": 147949936,
      "parts": [
       {
        "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-01_43bccd99f3f7_bachelor-point-season-05-chapters-16-episode-127-k_720p.mp4",
-       "size": 147954644,
+       "size": 147949936,
        "duration": 1282
       }
      ]
     },
     {
      "height": 480,
-     "size": 89320884,
+     "size": 89307655,
      "parts": [
       {
        "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-01_43bccd99f3f7_bachelor-point-season-05-chapters-16-episode-127-k_480p.mp4",
-       "size": 89320884,
+       "size": 89307655,
        "duration": 1282
       }
      ]
@@ -505,31 +505,7 @@
    ],
    "series": "s5",
    "ep": 126,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 172653633,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-01_215ff254ca95_bachelor-point-season-05-chapters-16-episode-126-k_720p.mp4",
-       "size": 172653633,
-       "duration": 1312
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 102530351,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-01_215ff254ca95_bachelor-point-season-05-chapters-16-episode-126-k_480p.mp4",
-       "size": 102530351,
-       "duration": 1312
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "023cd2d059db",
@@ -548,31 +524,7 @@
    ],
    "series": "s5",
    "ep": 125,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 188114986,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-01_023cd2d059db_bachelor-point-season-05-chapters-16-episode-125-k_720p.mp4",
-       "size": 188114986,
-       "duration": 1401
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 110591266,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-01_023cd2d059db_bachelor-point-season-05-chapters-16-episode-125-k_480p.mp4",
-       "size": 110591266,
-       "duration": 1401
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "ad296a4d84cf",
@@ -591,31 +543,7 @@
    ],
    "series": "s5",
    "ep": 123,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 166901393,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-10-31_ad296a4d84cf_bachelor-point-season-05-chapters-16-episode-123-k_720p.mp4",
-       "size": 166901393,
-       "duration": 1288
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 99585419,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-10-31_ad296a4d84cf_bachelor-point-season-05-chapters-16-episode-123-k_480p.mp4",
-       "size": 99585419,
-       "duration": 1288
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "8442e2fb940e",
@@ -634,31 +562,7 @@
    ],
    "series": "s5",
    "ep": 122,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 154056655,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-10-31_8442e2fb940e_bachelor-point-season-05-chapters-16-episode-122-k_720p.mp4",
-       "size": 154056655,
-       "duration": 1227
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 92741243,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-10-31_8442e2fb940e_bachelor-point-season-05-chapters-16-episode-122-k_480p.mp4",
-       "size": 92741243,
-       "duration": 1227
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "42e87ad25113",
@@ -677,31 +581,7 @@
    ],
    "series": "s5",
    "ep": 121,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 171348920,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-10-31_42e87ad25113_bachelor-point-season-05-chapters-16-episode-121-k_720p.mp4",
-       "size": 171348920,
-       "duration": 1292
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 102809141,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-10-31_42e87ad25113_bachelor-point-season-05-chapters-16-episode-121-k_480p.mp4",
-       "size": 102809141,
-       "duration": 1292
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "e17a1209a417",
@@ -720,31 +600,7 @@
    ],
    "series": "s5",
    "ep": 119,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 144189981,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_e17a1209a417_bachelor-point-season-05-chapters-15-episode-119-k_720p.mp4",
-       "size": 144189981,
-       "duration": 1137
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 85774350,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_e17a1209a417_bachelor-point-season-05-chapters-15-episode-119-k_480p.mp4",
-       "size": 85774350,
-       "duration": 1137
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "d38ba8ce590a",
@@ -763,31 +619,7 @@
    ],
    "series": "s5",
    "ep": 116,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 140511426,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_d38ba8ce590a_bachelor-point-season-05-chapters-15-episode-116-k_720p.mp4",
-       "size": 140511426,
-       "duration": 1155
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 84683369,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_d38ba8ce590a_bachelor-point-season-05-chapters-15-episode-116-k_480p.mp4",
-       "size": 84683369,
-       "duration": 1155
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "6f81f94e0866",
@@ -806,31 +638,7 @@
    ],
    "series": "s5",
    "ep": 114,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 148295388,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_6f81f94e0866_bachelor-point-season-05-chapters-15-episode-114-k_720p.mp4",
-       "size": 148295388,
-       "duration": 1145
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 88826918,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_6f81f94e0866_bachelor-point-season-05-chapters-15-episode-114-k_480p.mp4",
-       "size": 88826918,
-       "duration": 1145
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "596de5edcd10",
@@ -849,31 +657,7 @@
    ],
    "series": "s5",
    "ep": 118,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 180417802,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_596de5edcd10_bachelor-point-season-05-chapters-15-episode-118-k_720p.mp4",
-       "size": 180417802,
-       "duration": 1384
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 107794747,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_596de5edcd10_bachelor-point-season-05-chapters-15-episode-118-k_480p.mp4",
-       "size": 107794747,
-       "duration": 1384
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "2d588601cd0c",
@@ -912,31 +696,7 @@
    ],
    "series": "s5",
    "ep": 120,
-   "thumb": 1,
-   "variants": [
-    {
-     "height": 720,
-     "size": 176014135,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_1b571ea74e50_bachelor-point-season-05-chapters-15-episode-120-k_720p.mp4",
-       "size": 176014135,
-       "duration": 1326
-      }
-     ]
-    },
-    {
-     "height": 480,
-     "size": 105477278,
-     "parts": [
-      {
-       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-09-17_1b571ea74e50_bachelor-point-season-05-chapters-15-episode-120-k_480p.mp4",
-       "size": 105477278,
-       "duration": 1326
-      }
-     ]
-    }
-   ]
+   "thumb": 1
   },
   {
    "id": "1acf7b3a25f0",
@@ -4878,10 +4638,16 @@
    "error": "could not download any media source: ERROR: [youtube] 7ECW0qb4-Zk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
    "title": "Bachelor Point | Season 2 | EPISODE- 12 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
    "source": "https://www.youtube.com/watch?v=7ECW0qb4-Zk"
+  },
+  "yt326f4d45fd": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] tsNtnvTwgvQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Bachelor Point | Season 3 | MEGA VERSION | EP 49-51 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=tsNtnvTwgvQ"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-20T22:40:18+00:00",
+ "updated": "2026-12-20T22:49:11+00:00",
  "checked": "2026-12-20T15:20:49+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
