@@ -1,9 +1,3 @@
-12-20 21:10:52   YouTube info failed https://www.youtube.com/watch?v=MH6kDHaeePA: ERROR: [youtube] MH6kDHaeePA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-20 21:10:52   YouTube info failed https://www.youtube.com/watch?v=h1ACPnpOXc4: ERROR: [youtube] h1ACPnpOXc4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-20 21:10:52   YouTube info failed https://www.youtube.com/watch?v=tqAlfNNUJ_A: ERROR: [youtube] tqAlfNNUJ_A: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-20 21:10:53   YouTube info failed https://www.youtube.com/watch?v=vDi8UsyjK20: ERROR: [youtube] vDi8UsyjK20: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-20 21:10:53   YouTube info failed https://www.youtube.com/watch?v=9kPo-NwpVjE: ERROR: [youtube] 9kPo-NwpVjE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-20 21:10:53   YouTube info failed https://www.youtube.com/watch?v=whZxVfdu5ec: ERROR: [youtube] whZxVfdu5ec: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
 12-20 21:10:53   YouTube info failed https://www.youtube.com/watch?v=nYqU9-u70qo: ERROR: [youtube] nYqU9-u70qo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
 12-20 21:10:54   YouTube info failed https://www.youtube.com/watch?v=QB5DXlWsHN4: ERROR: [youtube] QB5DXlWsHN4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
 12-20 21:10:54   YouTube info failed https://www.youtube.com/watch?v=HaAMWQ5kp9M: ERROR: [youtube] HaAMWQ5kp9M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
@@ -398,3 +392,9 @@
 12-20 21:47:57   rendering 480p
 12-20 21:49:55   uploading 2026-11-01_43bccd99f3f7_bachelor-point-season-05-chapters-16-episode-127-k_720p.mp4 (148 MB) -> archive-2026
 12-20 21:50:01   uploading 2026-11-01_43bccd99f3f7_bachelor-point-season-05-chapters-16-episode-127-k_480p.mp4 (89 MB) -> archive-2026
+12-20 21:50:07 Renditions for Bachelor Point | Season 05 | Chapters 16 | Episode 126 | Kin
+12-20 21:50:07   fetching original to build [720, 480]
+12-20 21:50:11   rendering 720p
+12-20 21:52:59   rendering 480p
+12-20 21:55:06   uploading 2026-11-01_215ff254ca95_bachelor-point-season-05-chapters-16-episode-126-k_720p.mp4 (173 MB) -> archive-2026
+12-20 21:55:13   uploading 2026-11-01_215ff254ca95_bachelor-point-season-05-chapters-16-episode-126-k_480p.mp4 (103 MB) -> archive-2026
