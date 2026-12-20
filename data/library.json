@@ -18,7 +18,8 @@
    ],
    "series": "s5",
    "ep": 138,
-   "thumb": 1
+   "thumb": 1,
+   "qcheck": "2026-12-20T17:32:16+00:00"
   },
   {
    "id": "ee990f49258c",
@@ -37,7 +38,8 @@
    ],
    "series": "s5",
    "ep": 136,
-   "thumb": 1
+   "thumb": 1,
+   "qcheck": "2026-12-20T17:32:18+00:00"
   },
   {
    "id": "dabbdb34aad8",
@@ -56,7 +58,8 @@
    ],
    "series": "s5",
    "ep": 139,
-   "thumb": 1
+   "thumb": 1,
+   "qcheck": "2026-12-20T17:32:19+00:00"
   },
   {
    "id": "9a082cb730d2",
@@ -75,7 +78,8 @@
    ],
    "series": "s5",
    "ep": 135,
-   "thumb": 1
+   "thumb": 1,
+   "qcheck": "2026-12-20T17:32:21+00:00"
   },
   {
    "id": "867e9c343ad8",
@@ -94,7 +98,8 @@
    ],
    "series": "s5",
    "ep": 137,
-   "thumb": 1
+   "thumb": 1,
+   "qcheck": "2026-12-20T17:32:23+00:00"
   },
   {
    "id": "ca57901fc1bd",
@@ -113,7 +118,31 @@
    ],
    "series": "s5",
    "ep": 134,
-   "thumb": 1
+   "thumb": 1,
+   "variants": [
+    {
+     "height": 720,
+     "size": 173331931,
+     "parts": [
+      {
+       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-12_ca57901fc1bd_bachelor-point-season-05-chapters-17-part-a-episod_720p.mp4",
+       "size": 173331931,
+       "duration": 1428
+      }
+     ]
+    },
+    {
+     "height": 480,
+     "size": 103427166,
+     "parts": [
+      {
+       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-11-12_ca57901fc1bd_bachelor-point-season-05-chapters-17-part-a-episod_480p.mp4",
+       "size": 103427166,
+       "duration": 1428
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "b259b8ac2254",
@@ -455,7 +484,8 @@
    ],
    "series": "s5",
    "ep": 117,
-   "thumb": 1
+   "thumb": 1,
+   "qcheck": "2026-12-20T17:32:25+00:00"
   },
   {
    "id": "1b571ea74e50",
@@ -977,7 +1007,7 @@
  },
  "failed": {},
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-20T17:32:08+00:00",
+ "updated": "2026-12-20T17:39:17+00:00",
  "checked": "2026-12-20T15:20:49+00:00",
  "serieshash": "29909e2f337abe5305145841ae6f332a858c4a4d",
  "series": [
