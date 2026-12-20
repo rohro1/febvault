@@ -677,7 +677,31 @@
    ],
    "series": "s5",
    "ep": 121,
-   "thumb": 1
+   "thumb": 1,
+   "variants": [
+    {
+     "height": 720,
+     "size": 171353438,
+     "parts": [
+      {
+       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-10-31_42e87ad25113_bachelor-point-season-05-chapters-16-episode-121-k_720p.mp4",
+       "size": 171353438,
+       "duration": 1292
+      }
+     ]
+    },
+    {
+     "height": 480,
+     "size": 102796122,
+     "parts": [
+      {
+       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-10-31_42e87ad25113_bachelor-point-season-05-chapters-16-episode-121-k_480p.mp4",
+       "size": 102796122,
+       "duration": 1292
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "e17a1209a417",
@@ -4743,7 +4767,7 @@
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-20T23:05:14+00:00",
+ "updated": "2026-12-20T23:09:11+00:00",
  "checked": "2026-12-20T15:20:49+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
