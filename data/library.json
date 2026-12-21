@@ -5532,11 +5532,17 @@
    "error": "could not download any media source: ERROR: [youtube] QrO2HLewwpk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
    "title": "Bachelor Point | Season 4 | MEGA VERSION | EP 86- 90 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
    "source": "https://www.youtube.com/watch?v=QrO2HLewwpk"
+  },
+  "yt03ff0623da": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] EHuB1C-481s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Best Moments of Episode 33 | Bachelor Point | Season 02",
+   "source": "https://www.youtube.com/watch?v=EHuB1C-481s"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-21T15:50:55+00:00",
- "checked": "2026-12-21T08:05:35+00:00",
+ "updated": "2026-12-21T15:54:08+00:00",
+ "checked": "2026-12-21T15:54:08+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
   {
