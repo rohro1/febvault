@@ -1213,7 +1213,31 @@
    ],
    "series": "s5",
    "ep": 110,
-   "thumb": 1
+   "thumb": 1,
+   "variants": [
+    {
+     "height": 720,
+     "size": 164997805,
+     "parts": [
+      {
+       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-08-20_9844fae35b80_bachelor-point-season-05-chapters-14-episode-110-k_720p.mp4",
+       "size": 164997805,
+       "duration": 1258
+      }
+     ]
+    },
+    {
+     "height": 480,
+     "size": 99528870,
+     "parts": [
+      {
+       "url": "https://github.com/rohro1/febvault/releases/download/archive-2026/2026-08-20_9844fae35b80_bachelor-point-season-05-chapters-14-episode-110-k_480p.mp4",
+       "size": 99528870,
+       "duration": 1258
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "83f79ed9c198",
@@ -5028,10 +5052,28 @@
    "error": "could not download any media source: ERROR: [youtube] tsNtnvTwgvQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
    "title": "Bachelor Point | Season 3 | MEGA VERSION | EP 49-51 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
    "source": "https://www.youtube.com/watch?v=tsNtnvTwgvQ"
+  },
+  "yt37724f1506": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] AbwOuAJCIYc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Bachelor Point | Season 2 | EPISODE- 57 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=AbwOuAJCIYc"
+  },
+  "ytcc7147bfb6": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] EYt4oJ5esHg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Bachelor Point | Season 2 | EPISODE- 55 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=EYt4oJ5esHg"
+  },
+  "yt2f2febe122": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] Yo0e2_WN6n8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Bachelor Point | Season 2 | EPISODE- 17 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=Yo0e2_WN6n8"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-20T23:54:06+00:00",
+ "updated": "2026-12-21T00:03:26+00:00",
  "checked": "2026-12-20T15:20:49+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
