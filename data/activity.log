@@ -1,9 +1,3 @@
-12-21 05:58:30   YouTube info failed https://www.youtube.com/watch?v=Bo_J9JY5jPA: ERROR: [youtube] Bo_J9JY5jPA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-21 05:58:30   YouTube info failed https://www.youtube.com/watch?v=JeqPBZENck4: ERROR: [youtube] JeqPBZENck4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-21 05:58:30   YouTube info failed https://www.youtube.com/watch?v=kjvQ63sJKqA: ERROR: [youtube] kjvQ63sJKqA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-21 05:58:30   YouTube info failed https://www.youtube.com/watch?v=QFs-acOOG8s: ERROR: [youtube] QFs-acOOG8s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-21 05:58:31   YouTube info failed https://www.youtube.com/watch?v=sv7cv1msfVk: ERROR: [youtube] sv7cv1msfVk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-12-21 05:58:31   YouTube info failed https://www.youtube.com/watch?v=h1ACPnpOXc4: ERROR: [youtube] h1ACPnpOXc4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
 12-21 05:58:31   YouTube info failed https://www.youtube.com/watch?v=tqAlfNNUJ_A: ERROR: [youtube] tqAlfNNUJ_A: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
 12-21 05:58:31   YouTube info failed https://www.youtube.com/watch?v=MH6kDHaeePA: ERROR: [youtube] MH6kDHaeePA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
 12-21 05:58:32   YouTube info failed https://www.youtube.com/watch?v=Wc6asEzAvpo: ERROR: [youtube] Wc6asEzAvpo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
@@ -398,3 +392,9 @@
 12-21 06:41:37   rendering 480p
 12-21 06:44:03   uploading 2026-07-28_79b80f841052_bachelor-point-season-05-chapters-13-episode-100-k_720p.mp4 (158 MB) -> archive-2026
 12-21 06:44:10   uploading 2026-07-28_79b80f841052_bachelor-point-season-05-chapters-13-episode-100-k_480p.mp4 (95 MB) -> archive-2026
+12-21 06:44:19 Renditions for Bachelor Point | Season 05 | Chapters 13 | Episode 97 | King
+12-21 06:44:19   fetching original to build [720, 480]
+12-21 06:44:24   rendering 720p
+12-21 06:47:48   rendering 480p
+12-21 06:50:12   uploading 2026-07-28_393aef910cdf_bachelor-point-season-05-chapters-13-episode-97-ki_720p.mp4 (190 MB) -> archive-2026
+12-21 06:50:21   uploading 2026-07-28_393aef910cdf_bachelor-point-season-05-chapters-13-episode-97-ki_480p.mp4 (115 MB) -> archive-2026
