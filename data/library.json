@@ -5538,11 +5538,17 @@
    "error": "could not download any media source: ERROR: [youtube] EHuB1C-481s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
    "title": "Best Moments of Episode 33 | Bachelor Point | Season 02",
    "source": "https://www.youtube.com/watch?v=EHuB1C-481s"
+  },
+  "yta5592944dd": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] LuPNP3o0btk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "title": "Best Moments of Episode 20 | Bachelor Point | Season 04",
+   "source": "https://www.youtube.com/watch?v=LuPNP3o0btk"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-22T00:51:49+00:00",
- "checked": "2026-12-21T15:54:08+00:00",
+ "updated": "2026-12-22T01:16:19+00:00",
+ "checked": "2026-12-22T01:16:19+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
   {
