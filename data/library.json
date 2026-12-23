@@ -5574,11 +5574,17 @@
    "error": "could not download any media source: ERROR: [youtube] hdd1lmRcWuQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manuall",
    "title": "Bachelor Point | Season 4 | EPISODE 23 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
    "source": "https://www.youtube.com/watch?v=hdd1lmRcWuQ"
+  },
+  "ytf379a25afa": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] V6sbst1A-qA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Best Moments of Episode 53 | Bachelor Point | Season 04",
+   "source": "https://www.youtube.com/watch?v=V6sbst1A-qA"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-23T14:05:24+00:00",
- "checked": "2026-12-23T06:29:47+00:00",
+ "updated": "2026-12-23T14:08:17+00:00",
+ "checked": "2026-12-23T14:08:17+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
   {
