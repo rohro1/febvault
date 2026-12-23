@@ -5568,11 +5568,17 @@
    "error": "could not download any media source: ERROR: [youtube] L06_uXylJCE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
    "title": "Best Moments of Episode 35 | Bachelor Point | Season 03",
    "source": "https://www.youtube.com/watch?v=L06_uXylJCE"
+  },
+  "ytefb4564b67": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] hdd1lmRcWuQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manuall",
+   "title": "Bachelor Point | Season 4 | EPISODE 23 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=hdd1lmRcWuQ"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-23T06:19:05+00:00",
- "checked": "2026-12-22T23:43:48+00:00",
+ "updated": "2026-12-23T06:29:47+00:00",
+ "checked": "2026-12-23T06:29:47+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
   {
