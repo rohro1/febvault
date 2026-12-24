@@ -5488,7 +5488,8 @@
   "yt1369f1894d": "https://www.youtube.com/watch?v=mvHheGp216g",
   "yt1f2663cf12": "https://www.youtube.com/watch?v=XTXrgC0-7-Y",
   "yt88309da8b0": "https://www.youtube.com/watch?v=VzPuI67zJHo",
-  "ytaa2abdbe0d": "https://www.youtube.com/watch?v=Ny06pIiRumM"
+  "ytaa2abdbe0d": "https://www.youtube.com/watch?v=Ny06pIiRumM",
+  "yt9a660b5c46": "https://www.youtube.com/watch?v=K3LjC4ubAWs"
  },
  "failed": {
   "ytcf58ba0725": {
@@ -5580,11 +5581,23 @@
    "error": "could not download any media source: ERROR: [youtube] V6sbst1A-qA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
    "title": "Best Moments of Episode 53 | Bachelor Point | Season 04",
    "source": "https://www.youtube.com/watch?v=V6sbst1A-qA"
+  },
+  "yt4189eacd2d": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] RgaIkem0FsU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Best Moments of Episode 02 | Bachelor Point | Season 02",
+   "source": "https://www.youtube.com/watch?v=RgaIkem0FsU"
+  },
+  "yt471f0764de": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] UNlVTIYATLE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Bachelor Point | Season 4 | EPISODE 73 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=UNlVTIYATLE"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-24T18:59:18+00:00",
- "checked": "2026-12-24T06:30:04+00:00",
+ "updated": "2026-12-24T19:02:45+00:00",
+ "checked": "2026-12-24T19:02:45+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
   {
