@@ -5594,11 +5594,17 @@
    "error": "could not download any media source: ERROR: [youtube] UNlVTIYATLE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
    "title": "Bachelor Point | Season 4 | EPISODE 73 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
    "source": "https://www.youtube.com/watch?v=UNlVTIYATLE"
+  },
+  "yt4bdf406931": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] 64hUivW8ESs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Bachelor Point | Season 3 | EPISODE- 19 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=64hUivW8ESs"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-26T06:18:04+00:00",
- "checked": "2026-12-25T18:55:43+00:00",
+ "updated": "2026-12-26T06:20:56+00:00",
+ "checked": "2026-12-26T06:20:56+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
   {
