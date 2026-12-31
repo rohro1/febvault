@@ -5490,7 +5490,8 @@
   "yt88309da8b0": "https://www.youtube.com/watch?v=VzPuI67zJHo",
   "ytaa2abdbe0d": "https://www.youtube.com/watch?v=Ny06pIiRumM",
   "yt9a660b5c46": "https://www.youtube.com/watch?v=K3LjC4ubAWs",
-  "yt9a6dd1b43e": "https://www.youtube.com/watch?v=jrgU80-IPRI"
+  "yt9a6dd1b43e": "https://www.youtube.com/watch?v=jrgU80-IPRI",
+  "ytf4c86794bf": "https://www.youtube.com/watch?v=PnjaRsM5R8A"
  },
  "failed": {
   "ytcf58ba0725": {
@@ -5636,11 +5637,35 @@
    "error": "could not download any media source: ERROR: [youtube] tYfQz7FdwVA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
    "title": "Bachelor Point | Season 3 | EPISODE- 59 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
    "source": "https://www.youtube.com/watch?v=tYfQz7FdwVA"
+  },
+  "yte7654f7cbc": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] 9mVAeoODsZ4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Best Moments of Episode 20 | Bachelor Point | Season 02",
+   "source": "https://www.youtube.com/watch?v=9mVAeoODsZ4"
+  },
+  "ytf1c70105e6": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] m4dln1ymBFI: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Bachelor Point | Season 2 | MEGA VERSION | EP 07-09 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=m4dln1ymBFI"
+  },
+  "ytc9e4d00ddf": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] EbkcAXmL1fo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Best Moments of Episode 111 | Bachelor Point | Season 04",
+   "source": "https://www.youtube.com/watch?v=EbkcAXmL1fo"
+  },
+  "yta7e1e0e79d": {
+   "count": 1,
+   "error": "could not download any media source: ERROR: [youtube] pEmBnVAtVK8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://",
+   "title": "Bachelor Point | Season 3 | EPISODE- 14 | Kajal Arefin Ome | Dhruba Tv Drama Serial",
+   "source": "https://www.youtube.com/watch?v=pEmBnVAtVK8"
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2026-12-31T20:00:41+00:00",
- "checked": "2026-12-31T06:58:53+00:00",
+ "updated": "2026-12-31T20:04:12+00:00",
+ "checked": "2026-12-31T20:04:12+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
   {
