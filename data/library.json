@@ -19,7 +19,7 @@
    "series": "s5",
    "ep": 138,
    "thumb": 1,
-   "qcheck": "2026-12-29T20:57:12+00:00"
+   "qcheck": "2027-01-01T20:11:37+00:00"
   },
   {
    "id": "ee990f49258c",
@@ -39,7 +39,7 @@
    "series": "s5",
    "ep": 136,
    "thumb": 1,
-   "qcheck": "2026-12-29T20:57:15+00:00"
+   "qcheck": "2027-01-01T20:11:39+00:00"
   },
   {
    "id": "dabbdb34aad8",
@@ -59,7 +59,7 @@
    "series": "s5",
    "ep": 139,
    "thumb": 1,
-   "qcheck": "2026-12-29T20:57:17+00:00"
+   "qcheck": "2027-01-01T20:11:41+00:00"
   },
   {
    "id": "9a082cb730d2",
@@ -79,7 +79,7 @@
    "series": "s5",
    "ep": 135,
    "thumb": 1,
-   "qcheck": "2026-12-29T20:57:20+00:00"
+   "qcheck": "2027-01-01T20:11:43+00:00"
   },
   {
    "id": "867e9c343ad8",
@@ -99,7 +99,7 @@
    "series": "s5",
    "ep": 137,
    "thumb": 1,
-   "qcheck": "2026-12-29T20:57:23+00:00"
+   "qcheck": "2027-01-01T20:11:45+00:00"
   },
   {
    "id": "ca57901fc1bd",
@@ -5491,7 +5491,8 @@
   "ytaa2abdbe0d": "https://www.youtube.com/watch?v=Ny06pIiRumM",
   "yt9a660b5c46": "https://www.youtube.com/watch?v=K3LjC4ubAWs",
   "yt9a6dd1b43e": "https://www.youtube.com/watch?v=jrgU80-IPRI",
-  "ytf4c86794bf": "https://www.youtube.com/watch?v=PnjaRsM5R8A"
+  "ytf4c86794bf": "https://www.youtube.com/watch?v=PnjaRsM5R8A",
+  "yt94fe5f7600": "https://www.youtube.com/watch?v=5WhAg5NWMVg"
  },
  "failed": {
   "ytcf58ba0725": {
@@ -5664,8 +5665,8 @@
   }
  },
  "channel": "https://www.febspot.com/md-shaifuddin/",
- "updated": "2027-01-01T20:08:23+00:00",
- "checked": "2027-01-01T07:21:29+00:00",
+ "updated": "2027-01-01T20:11:45+00:00",
+ "checked": "2027-01-01T20:11:45+00:00",
  "serieshash": "5641546d9872b90666a3da331d08266da803a13d",
  "series": [
   {
